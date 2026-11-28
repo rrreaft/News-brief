@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sat, 28 Nov 2026 06:02:56 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 20:02:54 +0000</lastBuildDate>
+  <item>
+   <title>Saturday 28 November, evening</title>
+   <description>Corrections on Norway's budget (four-party deal without the Greens) and Jensen Huang's hearing dates, the OPEC+ 2027 meeting on Sunday, a snow warning for Oslo, and the week ahead.</description>
+   <itunes:summary>Corrections on Norway's budget (four-party deal without the Greens) and Jensen Huang's hearing dates, the OPEC+ 2027 meeting on Sunday, a snow warning for Oslo, and the week ahead.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-11-28-evening.mp3" length="4303341" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-11-28-evening</guid>
+   <pubDate>Sat, 28 Nov 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:08:58</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Saturday 28 November, morning</title>
    <description>Nvidia pauses AI-server shipments to Southeast Asia before Jensen Huang faces Congress, the Jazan refinery strike, OPEC+ on Sunday, Norway's data-centre conflict-of-interest row and the budget deadline.</description>

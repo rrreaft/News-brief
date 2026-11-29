@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sun, 29 Nov 2026 06:02:28 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 20:01:26 +0000</lastBuildDate>
+  <item>
+   <title>Sunday 29 November, evening</title>
+   <description>OPEC+ holds Q1 2027 output steady and delays 2027 quotas to June, Labour races to save Norway's budget, Huang's Senate hearing confirmed for Thursday, and the week ahead.</description>
+   <itunes:summary>OPEC+ holds Q1 2027 output steady and delays 2027 quotas to June, Labour races to save Norway's budget, Huang's Senate hearing confirmed for Thursday, and the week ahead.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-11-29-evening.mp3" length="3118701" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-11-29-evening</guid>
+   <pubDate>Sun, 29 Nov 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:06:30</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Sunday 29 November, morning</title>
    <description>Norse Atlantic's bankruptcy, OPEC+ meets with all 21 members, Gulf pressure on Hormuz and the Red Sea, Norway's budget, and the week ahead: Huang in Congress, Marvell, Salesforce, euro-area inflation and US jobs.</description>

@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Mon, 30 Nov 2026 20:04:09 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 06:05:15 +0000</lastBuildDate>
+  <item>
+   <title>Tuesday 1 December, morning</title>
+   <description>Anthropic delays its next model and calls for an AI speed limit as its shares jump 16%; Alphabet up 7%; Huang before Congress; record Korean chip exports; Marvell tonight.</description>
+   <itunes:summary>Anthropic delays its next model and calls for an AI speed limit as its shares jump 16%; Alphabet up 7%; Huang before Congress; record Korean chip exports; Marvell tonight.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-01-morning.mp3" length="3761517" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-01-morning</guid>
+   <pubDate>Tue, 01 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:07:50</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Monday 30 November, evening</title>
    <description>No majority for the budget and talk of a government crisis; AI cloud stocks jump despite Nvidia's pause; oil gives back its gains; Nordic property falls as rates fall; Marvell and a heavy week ahead.</description>

@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Wed, 02 Dec 2026 06:02:53 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 20:04:06 +0000</lastBuildDate>
+  <item>
+   <title>Wednesday 2 December, evening</title>
+   <description>Nvidia falls on DOJ subpoena report; Berkshire steady after Buffett; yields rise worldwide; Canadian banks beat; catch-up on Sweden's new government and Spain's election.</description>
+   <itunes:summary>Nvidia falls on DOJ subpoena report; Berkshire steady after Buffett; yields rise worldwide; Canadian banks beat; catch-up on Sweden's new government and Spain's election.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-02-evening.mp3" length="3310317" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-02-evening</guid>
+   <pubDate>Wed, 02 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:06:54</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Wednesday 2 December, morning</title>
    <description>Warren Buffett dies at 96; Marvell beats and raises but falls after hours; oil climbs after more Hormuz tanker attacks; Salesforce and Snowflake tonight.</description>

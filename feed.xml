@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Thu, 03 Dec 2026 06:01:31 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 20:08:27 +0000</lastBuildDate>
+  <item>
+   <title>Thursday 3 December, evening</title>
+   <description>Encryption scare hits Bitcoin and lifts cyber stocks; Huang grilled in the Senate; Anthropic record; Tesla-SpaceX merger talk; Canadian banks; Norway house prices and data-center deal.</description>
+   <itunes:summary>Encryption scare hits Bitcoin and lifts cyber stocks; Huang grilled in the Senate; Anthropic record; Tesla-SpaceX merger talk; Canadian banks; Norway house prices and data-center deal.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-03-evening.mp3" length="4531437" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-03-evening</guid>
+   <pubDate>Thu, 03 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:09:26</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Thursday 3 December, morning</title>
    <description>Salesforce sinks on a weak outlook while Snowflake jumps; Huang's Senate hearing today; Asia rallies; oil near $95 after more Hormuz attacks; Stavanger water outbreak.</description>

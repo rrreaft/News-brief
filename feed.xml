@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Wed, 02 Dec 2026 20:04:06 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 06:01:31 +0000</lastBuildDate>
+  <item>
+   <title>Thursday 3 December, morning</title>
+   <description>Salesforce sinks on a weak outlook while Snowflake jumps; Huang's Senate hearing today; Asia rallies; oil near $95 after more Hormuz attacks; Stavanger water outbreak.</description>
+   <itunes:summary>Salesforce sinks on a weak outlook while Snowflake jumps; Huang's Senate hearing today; Asia rallies; oil near $95 after more Hormuz attacks; Stavanger water outbreak.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-03-morning.mp3" length="3507117" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-03-morning</guid>
+   <pubDate>Thu, 03 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:07:18</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Wednesday 2 December, evening</title>
    <description>Nvidia falls on DOJ subpoena report; Berkshire steady after Buffett; yields rise worldwide; Canadian banks beat; catch-up on Sweden's new government and Spain's election.</description>

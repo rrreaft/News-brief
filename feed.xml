@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Thu, 03 Dec 2026 20:08:27 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 06:03:47 +0000</lastBuildDate>
+  <item>
+   <title>Friday 4 December, morning</title>
+   <description>OpenAI reportedly misses revenue targets and AI stocks slide in Asia; Tesla says no SpaceX deal yet; corrections; F5, Veeva, C3.ai; US jobs report ahead.</description>
+   <itunes:summary>OpenAI reportedly misses revenue targets and AI stocks slide in Asia; Tesla says no SpaceX deal yet; corrections; F5, Veeva, C3.ai; US jobs report ahead.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-04-morning.mp3" length="3864813" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-04-morning</guid>
+   <pubDate>Fri, 04 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:08:03</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Thursday 3 December, evening</title>
    <description>Encryption scare hits Bitcoin and lifts cyber stocks; Huang grilled in the Senate; Anthropic record; Tesla-SpaceX merger talk; Canadian banks; Norway house prices and data-center deal.</description>

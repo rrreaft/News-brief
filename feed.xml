@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Fri, 04 Dec 2026 20:03:56 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 06:04:18 +0000</lastBuildDate>
+  <item>
+   <title>Saturday 5 December, morning</title>
+   <description>Nvidia admits material weaknesses in its financial controls, OpenAI makes revenue its north star, Bitcoin slides, a correction on Anthropic, and Norway's budget talks run into the weekend.</description>
+   <itunes:summary>Nvidia admits material weaknesses in its financial controls, OpenAI makes revenue its north star, Bitcoin slides, a correction on Anthropic, and Norway's budget talks run into the weekend.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-05-morning.mp3" length="3203031" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-05-morning</guid>
+   <pubDate>Sat, 05 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:06:40</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Friday 4 December, evening</title>
    <description>Nvidia falls on filing delay; OpenAI fallout hits Oracle and CoreWeave; US loses jobs in November; Bitcoin below 50,000; Norway budget crisis.</description>

@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sat, 05 Dec 2026 20:02:13 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 06:03:04 +0000</lastBuildDate>
+  <item>
+   <title>Sunday 6 December, morning</title>
+   <description>More scrutiny for Nvidia, the encryption scare explained, Norway's budget on its final day, and the week ahead: the Fed, US inflation and Broadcom.</description>
+   <itunes:summary>More scrutiny for Nvidia, the encryption scare explained, Norway's budget on its final day, and the week ahead: the Fed, US inflation and Broadcom.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-06-morning.mp3" length="2961261" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-06-morning</guid>
+   <pubDate>Sun, 06 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:06:10</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Saturday 5 December, evening</title>
    <description>OpenAI and Anthropic's joint encryption statement, Bitcoin's round trip, new questions for Nvidia, and Norway's budget talks without a deal.</description>

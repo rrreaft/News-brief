@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sun, 06 Dec 2026 06:03:04 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 20:05:07 +0000</lastBuildDate>
+  <item>
+   <title>Sunday 6 December, evening</title>
+   <description>Budget talks go into a fateful night with no deal; the US Attorney General says there is no evidence Nvidia or Huang broke the law; Bitcoin rebounds above $46,000; 23-hour US stock trading begins; Iran claims tanker strikes in Hormuz; and the week ahead, from the Fed to Broadcom and CPI.</description>
+   <itunes:summary>Budget talks go into a fateful night with no deal; the US Attorney General says there is no evidence Nvidia or Huang broke the law; Bitcoin rebounds above $46,000; 23-hour US stock trading begins; Iran claims tanker strikes in Hormuz; and the week ahead, from the Fed to Broadcom and CPI.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-06-evening.mp3" length="2689623" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-06-evening</guid>
+   <pubDate>Sun, 06 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:05:35</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Sunday 6 December, morning</title>
    <description>More scrutiny for Nvidia, the encryption scare explained, Norway's budget on its final day, and the week ahead: the Fed, US inflation and Broadcom.</description>

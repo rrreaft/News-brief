@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Mon, 07 Dec 2026 06:03:46 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 20:03:13 +0000</lastBuildDate>
+  <item>
+   <title>Monday 7 December, evening</title>
+   <description>Budget deal gives MDG its oil win; Nvidia falls nearly 7% on a Beijing agreement, a board lawsuit and control weaknesses; Tesla drops 11% as SpaceX merger talks end; Vestas plunges 18%; SBB's D-share plan is voted down again.</description>
+   <itunes:summary>Budget deal gives MDG its oil win; Nvidia falls nearly 7% on a Beijing agreement, a board lawsuit and control weaknesses; Tesla drops 11% as SpaceX merger talks end; Vestas plunges 18%; SBB's D-share plan is voted down again.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-07-evening.mp3" length="3074925" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-07-evening</guid>
+   <pubDate>Mon, 07 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:06:24</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Monday 7 December, morning</title>
    <description>Nvidia reviews chip shipments and Taiwan falls 5%; the budget talks run through the night without a deal; the NSA weighs limits on AI code-breaking research; Bitcoin near a three-year low; oil up on tanker attacks; and the SBB EGM.</description>

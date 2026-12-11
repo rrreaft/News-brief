@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Fri, 11 Dec 2026 06:09:34 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 20:12:33 +0000</lastBuildDate>
+  <item>
+   <title>Friday 11 December, evening</title>
+   <description>Oslo Børs has its worst day of the year as oil hits four-month lows; Wall Street bounces on chips; Nscale denies a site sale; Swedish property rises on lower rates; Waller hints at more hikes; next week's central banks.</description>
+   <itunes:summary>Oslo Børs has its worst day of the year as oil hits four-month lows; Wall Street bounces on chips; Nscale denies a site sale; Swedish property rises on lower rates; Waller hints at more hikes; next week's central banks.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-11-evening.mp3" length="3909549" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-11-evening</guid>
+   <pubDate>Fri, 11 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:08:09</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Friday 11 December, morning</title>
    <description>Wall Street's worst day in months as AI-financing fears spread from Nscale; Asia slumps; Trump calls the Fed insane; Netanyahu ousted; oil falls; Costco beats; Swedish CPI today and Oracle on Monday.</description>

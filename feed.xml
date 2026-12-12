@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sat, 12 Dec 2026 06:05:25 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 20:04:45 +0000</lastBuildDate>
+  <item>
+   <title>Saturday 12 December, evening</title>
+   <description>Funding bill signed; Ukraine truce dates in dispute; Huang before Congress; Nscale's plans unravel and Aker's losses; Anthropic delays a model as OpenAI growth slows; Oracle on Monday.</description>
+   <itunes:summary>Funding bill signed; Ukraine truce dates in dispute; Huang before Congress; Nscale's plans unravel and Aker's losses; Anthropic delays a model as OpenAI growth slows; Oracle on Monday.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-12-evening.mp3" length="2530029" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-12-evening</guid>
+   <pubDate>Sat, 12 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:05:16</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Saturday 12 December, morning</title>
    <description>Holiday ceasefire in Ukraine; no US shutdown; Wall Street's bruising week; Nvidia shifts to renting AI systems and hits Dell; Anthropic joins the Nasdaq-100; Nscale ramps down Monarch; Oracle on Monday.</description>

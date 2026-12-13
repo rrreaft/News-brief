@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sun, 13 Dec 2026 06:07:38 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 20:07:21 +0000</lastBuildDate>
+  <item>
+   <title>Sunday 13 December, evening</title>
+   <description>Iran claims tankers hit mines in Hormuz, Xi lands in Miami for the G20, Samsung buys Modexus for 14.5 billion dollars, and the week ahead.</description>
+   <itunes:summary>Iran claims tankers hit mines in Hormuz, Xi lands in Miami for the G20, Samsung buys Modexus for 14.5 billion dollars, and the week ahead.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-13-evening.mp3" length="3221037" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-13-evening</guid>
+   <pubDate>Sun, 13 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:06:43</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Sunday 13 December, morning</title>
    <description>Putin agrees a holiday ceasefire, the G20 opens in Miami, Oracle reports Monday and four central banks decide this week, including Norges Bank on Thursday.</description>

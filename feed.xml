@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Tue, 15 Dec 2026 06:08:06 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 20:11:57 +0000</lastBuildDate>
+  <item>
+   <title>Tuesday 15 December, evening</title>
+   <description>Nvidia halts some China chip shipments, Oracle jumps 11%, Anthropic record on lock-up day, US core PPI firm, Oslo Børs −1.2%, Nscale-Ionic talks, Swedish property deals, Riksbank tomorrow.</description>
+   <itunes:summary>Nvidia halts some China chip shipments, Oracle jumps 11%, Anthropic record on lock-up day, US core PPI firm, Oslo Børs −1.2%, Nscale-Ionic talks, Swedish property deals, Riksbank tomorrow.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-15-evening.mp3" length="4860759" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-15-evening</guid>
+   <pubDate>Tue, 15 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:10:07</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Tuesday 15 December, morning</title>
    <description>Oracle beats but its backlog shrinks and cash burn grows, Wall Street falls 1%, Nvidia halts some China sales, Asia slides, the dollar above 10 kroner, and Anthropic's lock-up ends.</description>

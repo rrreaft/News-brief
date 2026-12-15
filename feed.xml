@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Mon, 14 Dec 2026 20:09:29 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 06:08:06 +0000</lastBuildDate>
+  <item>
+   <title>Tuesday 15 December, morning</title>
+   <description>Oracle beats but its backlog shrinks and cash burn grows, Wall Street falls 1%, Nvidia halts some China sales, Asia slides, the dollar above 10 kroner, and Anthropic's lock-up ends.</description>
+   <itunes:summary>Oracle beats but its backlog shrinks and cash burn grows, Wall Street falls 1%, Nvidia halts some China sales, Asia slides, the dollar above 10 kroner, and Anthropic's lock-up ends.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-15-morning.mp3" length="4032621" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-15-morning</guid>
+   <pubDate>Tue, 15 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:08:24</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Monday 14 December, evening</title>
    <description>Oslo bounces while Wall Street fades on AI fears, the dollar back at 10 kroner before Norges Bank, Store Ullevål Gård sold, Nscale sued, Anthropic jumps, and Oracle tonight.</description>

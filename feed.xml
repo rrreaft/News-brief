@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Tue, 15 Dec 2026 20:11:57 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 06:07:36 +0000</lastBuildDate>
+  <item>
+   <title>Wednesday 16 December, morning</title>
+   <description>Fed's Williams flags more hikes and Wall Street closes lower, Nvidia at a 20-month low on Huang reports, Oracle +9.9%, Heico beats but falls, krone weakens before Norges Bank, Riksbank today.</description>
+   <itunes:summary>Fed's Williams flags more hikes and Wall Street closes lower, Nvidia at a 20-month low on Huang reports, Oracle +9.9%, Heico beats but falls, krone weakens before Norges Bank, Riksbank today.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-16-morning.mp3" length="4326423" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-16-morning</guid>
+   <pubDate>Wed, 16 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:09:00</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Tuesday 15 December, evening</title>
    <description>Nvidia halts some China chip shipments, Oracle jumps 11%, Anthropic record on lock-up day, US core PPI firm, Oslo Børs −1.2%, Nscale-Ionic talks, Swedish property deals, Riksbank tomorrow.</description>

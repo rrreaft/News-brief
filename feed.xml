@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Wed, 16 Dec 2026 20:07:37 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 06:11:53 +0000</lastBuildDate>
+  <item>
+   <title>Thursday 17 December, morning</title>
+   <description>Correction on the Bank of England, the chip rally holds, Norges Bank, BoE and ECB decisions, the Lutnick hearing on Nvidia, states sue AI labs, Oslo property deals, and Micron tonight.</description>
+   <itunes:summary>Correction on the Bank of England, the chip rally holds, Norges Bank, BoE and ECB decisions, the Lutnick hearing on Nvidia, states sue AI labs, Oslo property deals, and Micron tonight.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-17-morning.mp3" length="4147437" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-17-morning</guid>
+   <pubDate>Thu, 17 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:08:38</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Wednesday 16 December, evening</title>
    <description>Chips rebound on China export comments, Nvidia board probe, soft US data, Riksbank hold, Oslo property deals, and tomorrow's Norges Bank, BoE and ECB decisions.</description>

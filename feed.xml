@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Fri, 18 Dec 2026 06:07:42 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 20:10:54 +0000</lastBuildDate>
+  <item>
+   <title>Friday 18 December, evening</title>
+   <description>Wall Street extends its rebound on quad-witching day, Micron slides 6.6% after results, Anthropic hits a record before joining the Nasdaq-100, Iran's Hormuz mine claims, Oslo Børs +1.3% and a stronger krone, Nordic property deals, Carnival and Nike.</description>
+   <itunes:summary>Wall Street extends its rebound on quad-witching day, Micron slides 6.6% after results, Anthropic hits a record before joining the Nasdaq-100, Iran's Hormuz mine claims, Oslo Børs +1.3% and a stronger krone, Nordic property deals, Carnival and Nike.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-18-evening.mp3" length="3763671" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-18-evening</guid>
+   <pubDate>Fri, 18 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:07:50</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Friday 18 December, morning</title>
    <description>Micron's record quarter meets a falling stock, closes after the big rally, Nike's China slump, the Bank of Japan hikes, and the strong krone after Norges Bank.</description>

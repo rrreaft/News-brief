@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sat, 19 Dec 2026 06:12:35 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 20:11:26 +0000</lastBuildDate>
+  <item>
+   <title>Saturday 19 December, evening</title>
+   <description>Iran widens its attacks on shipping around Hormuz, Bouygues, Orange and Free sign a $21.7bn deal for SFR, Nvidia's board consulted security officials, Anthropic's Nasdaq-100 debut, a Norwegian giga data center can't get power before 2040.</description>
+   <itunes:summary>Iran widens its attacks on shipping around Hormuz, Bouygues, Orange and Free sign a $21.7bn deal for SFR, Nvidia's board consulted security officials, Anthropic's Nasdaq-100 debut, a Norwegian giga data center can't get power before 2040.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-19-evening.mp3" length="3505239" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-19-evening</guid>
+   <pubDate>Sat, 19 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:07:17</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Saturday 19 December, morning</title>
    <description>Anthropic closes up almost 13% above a $2 trillion market value, Friday's closes corrected, the New York Fed's Williams says rates need to rise, Hormuz tanker attacks, Nscale pauses its West Virginia campus, Vedum steps down.</description>

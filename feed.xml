@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Mon, 21 Dec 2026 06:11:42 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 20:14:16 +0000</lastBuildDate>
+  <item>
+   <title>Monday 21 December, evening</title>
+   <description>Anthropic stumbles on its Nasdaq-100 debut, the US 10-year tops 5%, the House votes on chip curbs, Verisure gets a CVC approach, and Folksam buys JM housing projects.</description>
+   <itunes:summary>Anthropic stumbles on its Nasdaq-100 debut, the US 10-year tops 5%, the House votes on chip curbs, Verisure gets a CVC approach, and Folksam buys JM housing projects.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-21-evening.mp3" length="6453741" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-21-evening</guid>
+   <pubDate>Mon, 21 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:13:27</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Monday 21 December, morning</title>
    <description>Oil shrugs off Hormuz attacks, Nscale's Anthropic campus partly collapsed, Asia rallies on AI, Anthropic joins the Nasdaq-100, and Citycon sells Kilden Senter in Stavanger.</description>

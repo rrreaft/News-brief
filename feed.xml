@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Tue, 22 Dec 2026 20:16:48 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 06:20:38 +0000</lastBuildDate>
+  <item>
+   <title>Wednesday 23 December, morning</title>
+   <description>Trump hesitates on the chip-export bill, Tuesday's closes corrected, Taiwan slumps while Hong Kong rallies, Nvidia's China and drone headlines, KB Home misses, and the day's PCE data.</description>
+   <itunes:summary>Trump hesitates on the chip-export bill, Tuesday's closes corrected, Taiwan slumps while Hong Kong rallies, Nvidia's China and drone headlines, KB Home misses, and the day's PCE data.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-23-morning.mp3" length="5790039" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-23-morning</guid>
+   <pubDate>Wed, 23 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:12:03</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Tuesday 22 December, evening</title>
    <description>Chip stocks slide after the House votes 331-0 for export curbs, S&amp;P cuts Nvidia's rating, oil jumps on Gulf attacks, Oslo Børs rises, Swedish property deals, and Paychex results.</description>

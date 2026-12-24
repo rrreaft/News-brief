@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Thu, 24 Dec 2026 06:11:33 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 20:11:08 +0000</lastBuildDate>
+  <item>
+   <title>Thursday 24 December, evening</title>
+   <description>Christmas Eve: Trump says he will sign the AI chip export bill, Wall Street's short session, new tanker reports near Hormuz, the Fed's Williams and Warsh, and New York's data-center pause.</description>
+   <itunes:summary>Christmas Eve: Trump says he will sign the AI chip export bill, Wall Street's short session, new tanker reports near Hormuz, the Fed's Williams and Warsh, and New York's data-center pause.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-24-evening.mp3" length="5300781" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-24-evening</guid>
+   <pubDate>Thu, 24 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:11:03</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Thursday 24 December, morning</title>
    <description>Christmas Eve: the Dow tops 50,000 and chips finish strong, Nvidia's reported $250bn SpaceX order, the US-China truce extension, Anthropic +10.9%, oil and the Basra tanker attacks, and a quiet Oslo.</description>

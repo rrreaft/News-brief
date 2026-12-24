@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Wed, 23 Dec 2026 20:12:05 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 06:11:33 +0000</lastBuildDate>
+  <item>
+   <title>Thursday 24 December, morning</title>
+   <description>Christmas Eve: the Dow tops 50,000 and chips finish strong, Nvidia's reported $250bn SpaceX order, the US-China truce extension, Anthropic +10.9%, oil and the Basra tanker attacks, and a quiet Oslo.</description>
+   <itunes:summary>Christmas Eve: the Dow tops 50,000 and chips finish strong, Nvidia's reported $250bn SpaceX order, the US-China truce extension, Anthropic +10.9%, oil and the Basra tanker attacks, and a quiet Oslo.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-24-morning.mp3" length="5904855" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-24-morning</guid>
+   <pubDate>Thu, 24 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:12:17</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Wednesday 23 December, evening</title>
    <description>Core PCE hits a three-year high but stocks rise, Anthropic rebounds 11%, Trump warns of a chip trade war, oil drops 3.5%, Oslo Børs at a record, Ryanair leaves Gardermoen.</description>

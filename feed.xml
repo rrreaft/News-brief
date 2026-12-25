@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Fri, 25 Dec 2026 06:08:21 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 20:14:02 +0000</lastBuildDate>
+  <item>
+   <title>Friday 25 December, evening</title>
+   <description>Finland downs a likely Russian missile, China warns over the chip bill, the Ukraine truce nears its end, unconfirmed Hormuz tanker claims, Bitcoin tops $50k, and data-center pushback.</description>
+   <itunes:summary>Finland downs a likely Russian missile, China warns over the chip bill, the Ukraine truce nears its end, unconfirmed Hormuz tanker claims, Bitcoin tops $50k, and data-center pushback.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-25-evening.mp3" length="5667351" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-25-evening</guid>
+   <pubDate>Fri, 25 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:11:48</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Friday 25 December, morning</title>
    <description>Christmas Day: China threatens retaliation over the chip bill, Nvidia chips in Iranian drones, more Hormuz tanker reports, the Ukraine Christmas ceasefire, and Tokyo inflation at an 18-month high.</description>

@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sat, 26 Dec 2026 06:09:57 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 20:09:38 +0000</lastBuildDate>
+  <item>
+   <title>Saturday 26 December, evening</title>
+   <description>Deadly strike on Kyiv after the truce, Finland accuses Russia of a new airspace violation, four tankers ablaze in Hormuz, Trump to sign the chip bill, Pentagon reviews Cuba options, and New York's data-center moratorium.</description>
+   <itunes:summary>Deadly strike on Kyiv after the truce, Finland accuses Russia of a new airspace violation, four tankers ablaze in Hormuz, Trump to sign the chip bill, Pentagon reviews Cuba options, and New York's data-center moratorium.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-26-evening.mp3" length="4621293" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-26-evening</guid>
+   <pubDate>Sat, 26 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:09:38</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Saturday 26 December, morning</title>
    <description>Kyiv hit as the Christmas truce ends, Finland reports a second Russian airspace violation, more Hormuz tanker claims, China vows countermeasures on the chip bill, and data-center pushback.</description>

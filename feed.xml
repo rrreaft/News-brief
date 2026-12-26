@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Fri, 25 Dec 2026 20:14:02 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 06:09:57 +0000</lastBuildDate>
+  <item>
+   <title>Saturday 26 December, morning</title>
+   <description>Kyiv hit as the Christmas truce ends, Finland reports a second Russian airspace violation, more Hormuz tanker claims, China vows countermeasures on the chip bill, and data-center pushback.</description>
+   <itunes:summary>Kyiv hit as the Christmas truce ends, Finland reports a second Russian airspace violation, more Hormuz tanker claims, China vows countermeasures on the chip bill, and data-center pushback.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-26-morning.mp3" length="4925079" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-26-morning</guid>
+   <pubDate>Sat, 26 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:10:15</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Friday 25 December, evening</title>
    <description>Finland downs a likely Russian missile, China warns over the chip bill, the Ukraine truce nears its end, unconfirmed Hormuz tanker claims, Bitcoin tops $50k, and data-center pushback.</description>

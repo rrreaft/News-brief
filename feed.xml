@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sat, 26 Dec 2026 20:09:38 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 06:12:47 +0000</lastBuildDate>
+  <item>
+   <title>Sunday 27 December, morning</title>
+   <description>North Korean missiles on Kyiv, new Russian airspace violations in Finland and Poland, Cuba strike fears, Hormuz oil spills, Israel protests, and the week ahead.</description>
+   <itunes:summary>North Korean missiles on Kyiv, new Russian airspace violations in Finland and Poland, Cuba strike fears, Hormuz oil spills, Israel protests, and the week ahead.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-27-morning.mp3" length="3781101" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-27-morning</guid>
+   <pubDate>Sun, 27 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:07:53</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Saturday 26 December, evening</title>
    <description>Deadly strike on Kyiv after the truce, Finland accuses Russia of a new airspace violation, four tankers ablaze in Hormuz, Trump to sign the chip bill, Pentagon reviews Cuba options, and New York's data-center moratorium.</description>

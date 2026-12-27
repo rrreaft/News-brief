@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sun, 27 Dec 2026 06:12:47 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 20:15:43 +0000</lastBuildDate>
+  <item>
+   <title>Sunday 27 December, evening</title>
+   <description>Ukraine fires its own ballistic missiles into Russia; Kyiv drone strikes and a warhead drone in Poland; Hormuz mine claims; a US warship near Cuba; Nscale's West Virginia site; the short week ahead.</description>
+   <itunes:summary>Ukraine fires its own ballistic missiles into Russia; Kyiv drone strikes and a warhead drone in Poland; Hormuz mine claims; a US warship near Cuba; Nscale's West Virginia site; the short week ahead.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-27-evening.mp3" length="5442327" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-27-evening</guid>
+   <pubDate>Sun, 27 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:11:20</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Sunday 27 December, morning</title>
    <description>North Korean missiles on Kyiv, new Russian airspace violations in Finland and Poland, Cuba strike fears, Hormuz oil spills, Israel protests, and the week ahead.</description>

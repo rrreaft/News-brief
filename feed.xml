@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sun, 27 Dec 2026 20:15:43 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 06:09:48 +0000</lastBuildDate>
+  <item>
+   <title>Monday 28 December, morning</title>
+   <description>Trump lets the chip bill become law unsigned and calls Taiwan part of China; Trump calls the Fed the most dangerous enemy; Iran tanker claims and a US letter; Asia falls; DNB data breach; Nscale and Stargate funding.</description>
+   <itunes:summary>Trump lets the chip bill become law unsigned and calls Taiwan part of China; Trump calls the Fed the most dangerous enemy; Iran tanker claims and a US letter; Asia falls; DNB data breach; Nscale and Stargate funding.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-28-morning.mp3" length="5121453" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-28-morning</guid>
+   <pubDate>Mon, 28 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:10:40</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Sunday 27 December, evening</title>
    <description>Ukraine fires its own ballistic missiles into Russia; Kyiv drone strikes and a warhead drone in Poland; Hormuz mine claims; a US warship near Cuba; Nscale's West Virginia site; the short week ahead.</description>

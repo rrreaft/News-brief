@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Mon, 28 Dec 2026 20:17:35 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 06:13:46 +0000</lastBuildDate>
+  <item>
+   <title>Tuesday 29 December, morning</title>
+   <description>Cuba vows to respond, the US destroys an Iranian sea drone in Hormuz, China vows chip-law retaliation, and Asia rises on tech.</description>
+   <itunes:summary>Cuba vows to respond, the US destroys an Iranian sea drone in Hormuz, China vows chip-law retaliation, and Asia rises on tech.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-29-morning.mp3" length="4950423" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-29-morning</guid>
+   <pubDate>Tue, 29 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:10:18</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Monday 28 December, evening</title>
    <description>US strikes Cuba, Putin admits the Finland missile, chip stocks adjust to the export law, and record closes in Oslo and Stockholm.</description>

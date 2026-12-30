@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Wed, 30 Dec 2026 06:13:30 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 20:13:26 +0000</lastBuildDate>
+  <item>
+   <title>Wednesday 30 December, evening</title>
+   <description>Hawkish Fed minutes, Wall Street down about 1%, Ukraine strikes and prisoner swap before the truce, Anthropic cuts off SpaceX, the Google breach, oil down 2%, and Oslo's best year since 2009.</description>
+   <itunes:summary>Hawkish Fed minutes, Wall Street down about 1%, Ukraine strikes and prisoner swap before the truce, Anthropic cuts off SpaceX, the Google breach, oil down 2%, and Oslo's best year since 2009.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-30-evening.mp3" length="6075543" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-30-evening</guid>
+   <pubDate>Wed, 30 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:12:39</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Wednesday 30 December, morning</title>
    <description>Kyiv hit before the New Year truce, Cuba at the UN Security Council, Gulf attack claims as oil falls, Wall Street closes, Fed minutes tonight, and Oslo's last trading day of the year at a record.</description>

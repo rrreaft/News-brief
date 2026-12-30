@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Tue, 29 Dec 2026 20:14:36 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 06:13:30 +0000</lastBuildDate>
+  <item>
+   <title>Wednesday 30 December, morning</title>
+   <description>Kyiv hit before the New Year truce, Cuba at the UN Security Council, Gulf attack claims as oil falls, Wall Street closes, Fed minutes tonight, and Oslo's last trading day of the year at a record.</description>
+   <itunes:summary>Kyiv hit before the New Year truce, Cuba at the UN Security Council, Gulf attack claims as oil falls, Wall Street closes, Fed minutes tonight, and Oslo's last trading day of the year at a record.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-30-morning.mp3" length="6161175" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-30-morning</guid>
+   <pubDate>Wed, 30 Dec 2026 07:00:00 +0100</pubDate>
+   <itunes:duration>00:12:49</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Tuesday 29 December, evening</title>
    <description>Iran claims a Hormuz tanker hit a mine, Cuba backlash grows, Wall Street slips on yields, and Oslo sets a seventh straight record.</description>

@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Thu, 31 Dec 2026 06:08:04 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 20:12:03 +0000</lastBuildDate>
+  <item>
+   <title>Thursday 31 December, evening</title>
+   <description>Oil surges 7% and US 10-year yields top 5.2% as Trump weighs Iran strikes; Wall Street ends 2026 lower; Anthropic slides on a class action; Ukraine ceasefire holds; Xcel's 4.4 GW data-center power deal.</description>
+   <itunes:summary>Oil surges 7% and US 10-year yields top 5.2% as Trump weighs Iran strikes; Wall Street ends 2026 lower; Anthropic slides on a class action; Ukraine ceasefire holds; Xcel's 4.4 GW data-center power deal.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2026-12-31-evening.mp3" length="6244311" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2026-12-31-evening</guid>
+   <pubDate>Thu, 31 Dec 2026 21:00:00 +0100</pubDate>
+   <itunes:duration>00:13:00</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Thursday 31 December, morning</title>
    <description>Oil jumps nearly 4% as Trump weighs new Iran strikes, Wall Street's closes after the Fed minutes, the Ukraine holiday ceasefire, Cuba's war powers notice, and Musk on Anthropic.</description>

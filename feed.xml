@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Thu, 31 Dec 2026 20:12:03 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:10:05 +0000</lastBuildDate>
+  <item>
+   <title>Friday 1 January, morning</title>
+   <description>Trump says nothing imminent on Iran after oil's 7% jump; Wall Street closes 2026 with a fourth straight loss; Anthropic discloses Claude sent user data to a vendor for two years; Norway takes the OSCE chair.</description>
+   <itunes:summary>Trump says nothing imminent on Iran after oil's 7% jump; Wall Street closes 2026 with a fourth straight loss; Anthropic discloses Claude sent user data to a vendor for two years; Norway takes the OSCE chair.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2027-01-01-morning.mp3" length="5726103" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2027-01-01-morning</guid>
+   <pubDate>Fri, 01 Jan 2027 07:00:00 +0100</pubDate>
+   <itunes:duration>00:11:55</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Thursday 31 December, evening</title>
    <description>Oil surges 7% and US 10-year yields top 5.2% as Trump weighs Iran strikes; Wall Street ends 2026 lower; Anthropic slides on a class action; Ukraine ceasefire holds; Xcel's 4.4 GW data-center power deal.</description>

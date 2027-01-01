@@ -1,5 +1,14 @@
 [
  {
+  "file": "2027-01-01-morning.mp3",
+  "guid": "oslo-brief-2027-01-01-morning",
+  "title": "Friday 1 January, morning",
+  "desc": "Trump says nothing imminent on Iran after oil's 7% jump; Wall Street closes 2026 with a fourth straight loss; Anthropic discloses Claude sent user data to a vendor for two years; Norway takes the OSCE chair.",
+  "pub": "2027-01-01T07:00:00+01:00",
+  "bytes": 5726103,
+  "dur": "00:11:55"
+ },
+ {
   "file": "2026-12-31-evening.mp3",
   "guid": "oslo-brief-2026-12-31-evening",
   "title": "Thursday 31 December, evening",

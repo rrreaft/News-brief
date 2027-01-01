@@ -15,7 +15,18 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Fri, 01 Jan 2027 06:10:05 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 20:12:59 +0000</lastBuildDate>
+  <item>
+   <title>Friday 1 January, evening</title>
+   <description>UK pulls diplomats from Iran as the US weighs strikes; a second hidden tracking tool widens Anthropic's privacy story; Cuba confirms drone manufacturing at the bombed site; Russian attacks during the Ukraine ceasefire.</description>
+   <itunes:summary>UK pulls diplomats from Iran as the US weighs strikes; a second hidden tracking tool widens Anthropic's privacy story; Cuba confirms drone manufacturing at the bombed site; Russian attacks during the Ukraine ceasefire.</itunes:summary>
+   <enclosure url="https://rrreaft.github.io/News-brief/episodes/2027-01-01-evening.mp3" length="4687575" type="audio/mpeg"/>
+   <guid isPermaLink="false">oslo-brief-2027-01-01-evening</guid>
+   <pubDate>Fri, 01 Jan 2027 21:00:00 +0100</pubDate>
+   <itunes:duration>00:09:45</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Friday 1 January, morning</title>
    <description>Trump says nothing imminent on Iran after oil's 7% jump; Wall Street closes 2026 with a fourth straight loss; Anthropic discloses Claude sent user data to a vendor for two years; Norway takes the OSCE chair.</description>
